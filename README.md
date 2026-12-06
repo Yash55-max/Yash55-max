@@ -123,16 +123,6 @@ Git            ████████████████████ 90%
 
 ---
 
-## Contribution Graph
-
-<div align="center">
-
-[![Yashwanth's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Yash55-max&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
 ## Real-Time Metrics & Developer Insights
 
 <div align="center">
