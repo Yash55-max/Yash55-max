@@ -1,17 +1,20 @@
 {
-  "last_scan_utc": "2026-12-29T01:23:44Z",
-  "status": "no_changes",
+  "last_scan_utc": "2026-12-29T14:18:46Z",
+  "status": "changes_detected",
   "total_repos": 46,
-  "changed_repos": [],
+  "changed_repos": [
+    "thermals",
+    "Return-Desk"
+  ],
   "new_repos": [],
-  "heartbeat": "2026-12-29T01:23:44Z",
+  "heartbeat": "2026-12-29T14:18:46Z",
   "repos": [
     {
-      "name": "Yash55-max",
-      "html_url": "https://github.com/Yash55-max/Yash55-max",
-      "description": null,
-      "pushed_at": "2026-12-28T15:14:27Z",
-      "updated_at": "2026-11-12T15:22:05Z",
+      "name": "thermals",
+      "html_url": "https://github.com/Yash55-max/thermals",
+      "description": "Thermals (Thermal Control Center) is a native Linux application for monitoring all types of hardware telemetry and actively controlling system temperatures, cooling policies, and power profiles across all Linux environments and hardware architectures.",
+      "pushed_at": "2026-12-29T10:12:52Z",
+      "updated_at": "2026-11-14T16:21:30Z",
       "stars": 0,
       "forks": 0,
       "language": "Python",
@@ -21,11 +24,22 @@
       "name": "Return-Desk",
       "html_url": "https://github.com/Yash55-max/Return-Desk",
       "description": null,
-      "pushed_at": "2026-12-28T08:56:12Z",
+      "pushed_at": "2026-12-29T09:15:58Z",
       "updated_at": "2026-12-19T07:20:24Z",
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
+      "is_fork": false
+    },
+    {
+      "name": "Yash55-max",
+      "html_url": "https://github.com/Yash55-max/Yash55-max",
+      "description": null,
+      "pushed_at": "2026-12-29T06:23:57Z",
+      "updated_at": "2026-11-12T15:22:05Z",
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
       "is_fork": false
     },
     {
@@ -60,17 +74,6 @@
       "forks": 0,
       "language": "JavaScript",
       "is_fork": true
-    },
-    {
-      "name": "thermals",
-      "html_url": "https://github.com/Yash55-max/thermals",
-      "description": "Thermals (Thermal Control Center) is a native Linux application for monitoring all types of hardware telemetry and actively controlling system temperatures, cooling policies, and power profiles across all Linux environments and hardware architectures.",
-      "pushed_at": "2026-11-22T05:08:29Z",
-      "updated_at": "2026-11-14T16:21:30Z",
-      "stars": 0,
-      "forks": 0,
-      "language": "Python",
-      "is_fork": false
     },
     {
       "name": "first-contributions",
